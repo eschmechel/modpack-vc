@@ -1,0 +1,9 @@
+#build artifacts
+/build/
+CMakeFiles
+CMakeCache.txt
+
+#editor
+.vscode/
+
+compile_commands.json
